@@ -1,0 +1,17 @@
+{
+  "name": "30betcasino",
+  "version": "1.0.0",
+  "description": "The Pokies Casino Welcome Offers 2026 – Simple Withdrawals and Fair Wagering",
+  "main": "index.js",
+  "license": "MIT",
+  "homepage": "https://30bet-casino.de/",
+  "repository": {
+    "type": "git",
+    "url": "https://30bet-casino.de/"
+  },
+  "keywords": [
+    "notes",
+    "reference",
+    "package"
+  ]
+}
